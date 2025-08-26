@@ -1,0 +1,11 @@
+from fastapi import APIRouter
+
+router = APIRouter()
+
+@router.post("/login")
+def login(username: str, password: str):
+    return {"message": f"User {username} logged in successfully"}
+
+@router.post("/logout")
+def logout():
+    return {"message": "User logged out"}
